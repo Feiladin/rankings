@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "rankings": [
     {
       "type": "qidian_yuepiao",
@@ -7,51 +7,51 @@
       "books": [
         {
           "rank": 1,
-          "title": "玄鉴仙族",
-          "author": "季越人",
-          "category": "仙侠",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1035420986/180",
-          "bookURL": "https://m.qidian.com/book/1035420986/",
-          "description": "",
-          "badge": "3.15万月票",
-          "source": "qidian",
-          "sourceId": "1035420986"
-        },
-        {
-          "rank": 2,
-          "title": "神宠供应商",
-          "author": "轻泉流响",
-          "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050460263/180",
-          "bookURL": "https://m.qidian.com/book/1050460263/",
-          "description": "",
-          "badge": "2.37万月票",
-          "source": "qidian",
-          "sourceId": "1050460263"
-        },
-        {
-          "rank": 3,
-          "title": "让仙门再次伟大",
-          "author": "鹤守月满池",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049107474/180",
-          "bookURL": "https://m.qidian.com/book/1049107474/",
-          "description": "",
-          "badge": "2.07万月票",
-          "source": "qidian",
-          "sourceId": "1049107474"
-        },
-        {
-          "rank": 4,
           "title": "请勿高考时渡劫",
           "author": "最白的乌鸦",
           "category": "都市",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049898328/180",
           "bookURL": "https://m.qidian.com/book/1049898328/",
           "description": "",
-          "badge": "2.06万月票",
+          "badge": "3.39万月票",
           "source": "qidian",
           "sourceId": "1049898328"
+        },
+        {
+          "rank": 2,
+          "title": "玄鉴仙族",
+          "author": "季越人",
+          "category": "仙侠",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1035420986/180",
+          "bookURL": "https://m.qidian.com/book/1035420986/",
+          "description": "",
+          "badge": "3.33万月票",
+          "source": "qidian",
+          "sourceId": "1035420986"
+        },
+        {
+          "rank": 3,
+          "title": "神宠供应商",
+          "author": "轻泉流响",
+          "category": "轻小说",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050460263/180",
+          "bookURL": "https://m.qidian.com/book/1050460263/",
+          "description": "",
+          "badge": "2.51万月票",
+          "source": "qidian",
+          "sourceId": "1050460263"
+        },
+        {
+          "rank": 4,
+          "title": "让仙门再次伟大",
+          "author": "鹤守月满池",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049107474/180",
+          "bookURL": "https://m.qidian.com/book/1049107474/",
+          "description": "",
+          "badge": "2.46万月票",
+          "source": "qidian",
+          "sourceId": "1049107474"
         },
         {
           "rank": 5,
@@ -61,33 +61,33 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1042256511/180",
           "bookURL": "https://m.qidian.com/book/1042256511/",
           "description": "",
-          "badge": "1.52万月票",
+          "badge": "1.6万月票",
           "source": "qidian",
           "sourceId": "1042256511"
         },
         {
           "rank": 6,
-          "title": "剑烛大荒",
-          "author": "爱潜水的乌贼",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1048862481/180",
-          "bookURL": "https://m.qidian.com/book/1048862481/",
-          "description": "",
-          "badge": "1.48万月票",
-          "source": "qidian",
-          "sourceId": "1048862481"
-        },
-        {
-          "rank": 7,
           "title": "原来我是仙道天骄",
           "author": "醋六香",
           "category": "仙侠",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050032171/180",
           "bookURL": "https://m.qidian.com/book/1050032171/",
           "description": "",
-          "badge": "1.32万月票",
+          "badge": "1.58万月票",
           "source": "qidian",
           "sourceId": "1050032171"
+        },
+        {
+          "rank": 7,
+          "title": "剑烛大荒",
+          "author": "爱潜水的乌贼",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1048862481/180",
+          "bookURL": "https://m.qidian.com/book/1048862481/",
+          "description": "",
+          "badge": "1.56万月票",
+          "source": "qidian",
+          "sourceId": "1048862481"
         },
         {
           "rank": 8,
@@ -97,7 +97,7 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040765595/180",
           "bookURL": "https://m.qidian.com/book/1040765595/",
           "description": "",
-          "badge": "1.2万月票",
+          "badge": "1.32万月票",
           "source": "qidian",
           "sourceId": "1040765595"
         },
@@ -109,7 +109,7 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1010868264/180",
           "bookURL": "https://m.qidian.com/book/1010868264/",
           "description": "",
-          "badge": "1.16万月票",
+          "badge": "1.23万月票",
           "source": "qidian",
           "sourceId": "1010868264"
         },
@@ -121,33 +121,33 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050046338/180",
           "bookURL": "https://m.qidian.com/book/1050046338/",
           "description": "",
-          "badge": "1.05万月票",
+          "badge": "1.12万月票",
           "source": "qidian",
           "sourceId": "1050046338"
         },
         {
           "rank": 11,
-          "title": "1984：从川菜馆开始",
-          "author": "轻语江湖",
-          "category": "都市",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1044818845/180",
-          "bookURL": "https://m.qidian.com/book/1044818845/",
-          "description": "",
-          "badge": "9183月票",
-          "source": "qidian",
-          "sourceId": "1044818845"
-        },
-        {
-          "rank": 12,
           "title": "异度旅社",
           "author": "远瞳",
           "category": "科幻",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1041604040/180",
           "bookURL": "https://m.qidian.com/book/1041604040/",
           "description": "",
-          "badge": "9098月票",
+          "badge": "1.03万月票",
           "source": "qidian",
           "sourceId": "1041604040"
+        },
+        {
+          "rank": 12,
+          "title": "1984：从川菜馆开始",
+          "author": "轻语江湖",
+          "category": "都市",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1044818845/180",
+          "bookURL": "https://m.qidian.com/book/1044818845/",
+          "description": "",
+          "badge": "9797月票",
+          "source": "qidian",
+          "sourceId": "1044818845"
         },
         {
           "rank": 13,
@@ -157,33 +157,33 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1047881102/180",
           "bookURL": "https://m.qidian.com/book/1047881102/",
           "description": "",
-          "badge": "8670月票",
+          "badge": "9258月票",
           "source": "qidian",
           "sourceId": "1047881102"
         },
         {
           "rank": 14,
-          "title": "1980潮起潮落",
-          "author": "米饭的米",
-          "category": "都市",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050208156/180",
-          "bookURL": "https://m.qidian.com/book/1050208156/",
-          "description": "",
-          "badge": "8626月票",
-          "source": "qidian",
-          "sourceId": "1050208156"
-        },
-        {
-          "rank": 15,
           "title": "万朝之劫",
           "author": "余弦公式",
           "category": "游戏",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1046770618/180",
           "bookURL": "https://m.qidian.com/book/1046770618/",
           "description": "",
-          "badge": "8410月票",
+          "badge": "8929月票",
           "source": "qidian",
           "sourceId": "1046770618"
+        },
+        {
+          "rank": 15,
+          "title": "1980潮起潮落",
+          "author": "米饭的米",
+          "category": "都市",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050208156/180",
+          "bookURL": "https://m.qidian.com/book/1050208156/",
+          "description": "",
+          "badge": "8868月票",
+          "source": "qidian",
+          "sourceId": "1050208156"
         },
         {
           "rank": 16,
@@ -193,57 +193,57 @@
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049534879/180",
           "bookURL": "https://m.qidian.com/book/1049534879/",
           "description": "",
-          "badge": "8234月票",
+          "badge": "8662月票",
           "source": "qidian",
           "sourceId": "1049534879"
         },
         {
           "rank": 17,
-          "title": "还不起学贷的我只好兼职猎魔",
-          "author": "小夕岁",
-          "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049836819/180",
-          "bookURL": "https://m.qidian.com/book/1049836819/",
-          "description": "",
-          "badge": "7565月票",
-          "source": "qidian",
-          "sourceId": "1049836819"
-        },
-        {
-          "rank": 18,
           "title": "我的魔法没有上限！",
           "author": "瑟瑟发抖梨花猫",
           "category": "奇幻",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040840487/180",
           "bookURL": "https://m.qidian.com/book/1040840487/",
           "description": "",
-          "badge": "7560月票",
+          "badge": "7982月票",
           "source": "qidian",
           "sourceId": "1040840487"
         },
         {
-          "rank": 19,
-          "title": "那就让她们臣服吧！",
-          "author": "常世",
+          "rank": 18,
+          "title": "还不起学贷的我只好兼职猎魔",
+          "author": "小夕岁",
           "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051527654/180",
-          "bookURL": "https://m.qidian.com/book/1051527654/",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049836819/180",
+          "bookURL": "https://m.qidian.com/book/1049836819/",
           "description": "",
-          "badge": "7543月票",
+          "badge": "7908月票",
           "source": "qidian",
-          "sourceId": "1051527654"
+          "sourceId": "1049836819"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "姐姐，我也要一起当女仆吗？",
           "author": "电子熊猫",
           "category": "轻小说",
           "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1045463939/180",
           "bookURL": "https://m.qidian.com/book/1045463939/",
           "description": "",
-          "badge": "7295月票",
+          "badge": "7674月票",
           "source": "qidian",
           "sourceId": "1045463939"
+        },
+        {
+          "rank": 20,
+          "title": "那就让她们臣服吧！",
+          "author": "常世",
+          "category": "轻小说",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051527654/180",
+          "bookURL": "https://m.qidian.com/book/1051527654/",
+          "description": "",
+          "badge": "7668月票",
+          "source": "qidian",
+          "sourceId": "1051527654"
         }
       ]
     },
@@ -253,66 +253,6 @@
       "books": [
         {
           "rank": 1,
-          "title": "玄鉴仙族",
-          "author": "季越人",
-          "category": "仙侠",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1035420986/180",
-          "bookURL": "https://m.qidian.com/book/1035420986/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1035420986"
-        },
-        {
-          "rank": 2,
-          "title": "神宠供应商",
-          "author": "轻泉流响",
-          "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050460263/180",
-          "bookURL": "https://m.qidian.com/book/1050460263/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1050460263"
-        },
-        {
-          "rank": 3,
-          "title": "原来我是仙道天骄",
-          "author": "醋六香",
-          "category": "仙侠",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050032171/180",
-          "bookURL": "https://m.qidian.com/book/1050032171/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1050032171"
-        },
-        {
-          "rank": 4,
-          "title": "没钱修什么仙？",
-          "author": "熊狼狗",
-          "category": "仙侠",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1042256511/180",
-          "bookURL": "https://m.qidian.com/book/1042256511/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1042256511"
-        },
-        {
-          "rank": 5,
-          "title": "让仙门再次伟大",
-          "author": "鹤守月满池",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049107474/180",
-          "bookURL": "https://m.qidian.com/book/1049107474/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1049107474"
-        },
-        {
-          "rank": 6,
           "title": "请勿高考时渡劫",
           "author": "最白的乌鸦",
           "category": "都市",
@@ -324,7 +264,79 @@
           "sourceId": "1049898328"
         },
         {
+          "rank": 2,
+          "title": "玄鉴仙族",
+          "author": "季越人",
+          "category": "仙侠",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1035420986/180",
+          "bookURL": "https://m.qidian.com/book/1035420986/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1035420986"
+        },
+        {
+          "rank": 3,
+          "title": "夜无疆",
+          "author": "3 夜无疆 那一天太阳落下再也没有升起………………… 辰东",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040765595/180",
+          "bookURL": "https://m.qidian.com/book/1040765595/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1040765595"
+        },
+        {
+          "rank": 4,
+          "title": "神宠供应商",
+          "author": "轻泉流响",
+          "category": "轻小说",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050460263/180",
+          "bookURL": "https://m.qidian.com/book/1050460263/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1050460263"
+        },
+        {
+          "rank": 5,
+          "title": "没钱修什么仙？",
+          "author": "熊狼狗",
+          "category": "仙侠",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1042256511/180",
+          "bookURL": "https://m.qidian.com/book/1042256511/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1042256511"
+        },
+        {
+          "rank": 6,
+          "title": "让仙门再次伟大",
+          "author": "鹤守月满池",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049107474/180",
+          "bookURL": "https://m.qidian.com/book/1049107474/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1049107474"
+        },
+        {
           "rank": 7,
+          "title": "原来我是仙道天骄",
+          "author": "醋六香",
+          "category": "仙侠",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1050032171/180",
+          "bookURL": "https://m.qidian.com/book/1050032171/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1050032171"
+        },
+        {
+          "rank": 8,
           "title": "剑烛大荒",
           "author": "爱潜水的乌贼",
           "category": "玄幻",
@@ -336,28 +348,16 @@
           "sourceId": "1048862481"
         },
         {
-          "rank": 8,
-          "title": "我的魔法没有上限！",
-          "author": "瑟瑟发抖梨花猫",
-          "category": "奇幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040840487/180",
-          "bookURL": "https://m.qidian.com/book/1040840487/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1040840487"
-        },
-        {
           "rank": 9,
-          "title": "重生高考前99天",
-          "author": "柳岸花又明",
-          "category": "都市",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1038504669/180",
-          "bookURL": "https://m.qidian.com/book/1038504669/",
+          "title": "武道！",
+          "author": "田隶",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049534879/180",
+          "bookURL": "https://m.qidian.com/book/1049534879/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1038504669"
+          "sourceId": "1049534879"
         },
         {
           "rank": 10,
@@ -373,6 +373,18 @@
         },
         {
           "rank": 11,
+          "title": "重生高考前99天",
+          "author": "柳岸花又明",
+          "category": "都市",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1038504669/180",
+          "bookURL": "https://m.qidian.com/book/1038504669/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1038504669"
+        },
+        {
+          "rank": 12,
           "title": "道诡异仙",
           "author": "狐尾的笔",
           "category": "玄幻",
@@ -384,31 +396,7 @@
           "sourceId": "1031794030"
         },
         {
-          "rank": 12,
-          "title": "武道！",
-          "author": "田隶",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049534879/180",
-          "bookURL": "https://m.qidian.com/book/1049534879/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1049534879"
-        },
-        {
           "rank": 13,
-          "title": "夜无疆",
-          "author": "13 夜无疆 那一天太阳落下再也没有升起………………… 辰东",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040765595/180",
-          "bookURL": "https://m.qidian.com/book/1040765595/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1040765595"
-        },
-        {
-          "rank": 14,
           "title": "1984：从川菜馆开始",
           "author": "轻语江湖",
           "category": "都市",
@@ -418,6 +406,18 @@
           "badge": "",
           "source": "qidian",
           "sourceId": "1044818845"
+        },
+        {
+          "rank": 14,
+          "title": "我的魔法没有上限！",
+          "author": "瑟瑟发抖梨花猫",
+          "category": "奇幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1040840487/180",
+          "bookURL": "https://m.qidian.com/book/1040840487/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1040840487"
         },
         {
           "rank": 15,
@@ -433,30 +433,18 @@
         },
         {
           "rank": 16,
-          "title": "还不起学贷的我只好兼职猎魔",
-          "author": "小夕岁",
-          "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049836819/180",
-          "bookURL": "https://m.qidian.com/book/1049836819/",
+          "title": "以神通之名",
+          "author": "猪心虾仁",
+          "category": "都市",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1044896207/180",
+          "bookURL": "https://m.qidian.com/book/1044896207/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1049836819"
+          "sourceId": "1044896207"
         },
         {
           "rank": 17,
-          "title": "绍宋",
-          "author": "榴弹怕水",
-          "category": "历史",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1017281778/180",
-          "bookURL": "https://m.qidian.com/book/1017281778/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1017281778"
-        },
-        {
-          "rank": 18,
           "title": "异度旅社",
           "author": "远瞳",
           "category": "科幻",
@@ -468,7 +456,7 @@
           "sourceId": "1041604040"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "title": "捞尸人",
           "author": "纯洁滴小龙",
           "category": "都市",
@@ -480,16 +468,28 @@
           "sourceId": "1041637443"
         },
         {
-          "rank": 20,
-          "title": "元始法则",
-          "author": "飞天鱼",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1042108416/180",
-          "bookURL": "https://m.qidian.com/book/1042108416/",
+          "rank": 19,
+          "title": "还不起学贷的我只好兼职猎魔",
+          "author": "小夕岁",
+          "category": "轻小说",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1049836819/180",
+          "bookURL": "https://m.qidian.com/book/1049836819/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1042108416"
+          "sourceId": "1049836819"
+        },
+        {
+          "rank": 20,
+          "title": "廓晋",
+          "author": "榴弹怕水",
+          "category": "历史",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1047881102/180",
+          "bookURL": "https://m.qidian.com/book/1047881102/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1047881102"
         }
       ]
     },
@@ -499,18 +499,6 @@
       "books": [
         {
           "rank": 1,
-          "title": "影史：全球第一",
-          "author": "罪倾卿",
-          "category": "都市",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051051279/180",
-          "bookURL": "https://m.qidian.com/book/1051051279/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1051051279"
-        },
-        {
-          "rank": 2,
           "title": "长命百岁的我做汉天子",
           "author": "三更秋月明",
           "category": "历史",
@@ -520,6 +508,18 @@
           "badge": "",
           "source": "qidian",
           "sourceId": "1051755214"
+        },
+        {
+          "rank": 2,
+          "title": "秦末：从截胡吕雉开始",
+          "author": "一只秋梨喵",
+          "category": "历史",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051741075/180",
+          "bookURL": "https://m.qidian.com/book/1051741075/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1051741075"
         },
         {
           "rank": 3,
@@ -535,15 +535,15 @@
         },
         {
           "rank": 4,
-          "title": "秦末：从截胡吕雉开始",
-          "author": "一只秋梨喵",
-          "category": "历史",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051741075/180",
-          "bookURL": "https://m.qidian.com/book/1051741075/",
+          "title": "影史：全球第一",
+          "author": "罪倾卿",
+          "category": "都市",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051051279/180",
+          "bookURL": "https://m.qidian.com/book/1051051279/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1051741075"
+          "sourceId": "1051051279"
         },
         {
           "rank": 5,
@@ -559,18 +559,6 @@
         },
         {
           "rank": 6,
-          "title": "大明：我和嘉靖是发小",
-          "author": "香菇人",
-          "category": "历史",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051597557/180",
-          "bookURL": "https://m.qidian.com/book/1051597557/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1051597557"
-        },
-        {
-          "rank": 7,
           "title": "LOL：爱发抖音的我，宰治联盟",
           "author": "少些悲伤",
           "category": "游戏",
@@ -582,19 +570,19 @@
           "sourceId": "1051580043"
         },
         {
-          "rank": 8,
-          "title": "罗马将逝，但你说绿萝也是罗？",
-          "author": "干燥的皮鞋",
+          "rank": 7,
+          "title": "大明：我和嘉靖是发小",
+          "author": "香菇人",
           "category": "历史",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051729628/180",
-          "bookURL": "https://m.qidian.com/book/1051729628/",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051597557/180",
+          "bookURL": "https://m.qidian.com/book/1051597557/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1051729628"
+          "sourceId": "1051597557"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "同时穿越：但穿越的都是龙",
           "author": "青谪栀",
           "category": "轻小说",
@@ -604,6 +592,18 @@
           "badge": "",
           "source": "qidian",
           "sourceId": "1051837847"
+        },
+        {
+          "rank": 9,
+          "title": "罗马将逝，但你说绿萝也是罗？",
+          "author": "干燥的皮鞋",
+          "category": "历史",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051729628/180",
+          "bookURL": "https://m.qidian.com/book/1051729628/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1051729628"
         },
         {
           "rank": 10,
@@ -619,15 +619,15 @@
         },
         {
           "rank": 11,
-          "title": "从无限泻药开始的恐怖副本",
-          "author": "皮球是个大狗子",
+          "title": "龙族：同桌是龙王，我是共犯？",
+          "author": "斯缪闻听",
           "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051634004/180",
-          "bookURL": "https://m.qidian.com/book/1051634004/",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051752755/180",
+          "bookURL": "https://m.qidian.com/book/1051752755/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1051634004"
+          "sourceId": "1051752755"
         },
         {
           "rank": 12,
@@ -643,15 +643,15 @@
         },
         {
           "rank": 13,
-          "title": "龙族：同桌是龙王，我是共犯？",
-          "author": "斯缪闻听",
-          "category": "轻小说",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051752755/180",
-          "bookURL": "https://m.qidian.com/book/1051752755/",
+          "title": "焚香悟道，苟成武圣",
+          "author": "没蜗居的蜗牛",
+          "category": "玄幻",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1048754564/180",
+          "bookURL": "https://m.qidian.com/book/1048754564/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1051752755"
+          "sourceId": "1048754564"
         },
         {
           "rank": 14,
@@ -667,15 +667,15 @@
         },
         {
           "rank": 15,
-          "title": "焚香悟道，苟成武圣",
-          "author": "没蜗居的蜗牛",
-          "category": "玄幻",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1048754564/180",
-          "bookURL": "https://m.qidian.com/book/1048754564/",
+          "title": "从无限泻药开始的恐怖副本",
+          "author": "皮球是个大狗子",
+          "category": "轻小说",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051634004/180",
+          "bookURL": "https://m.qidian.com/book/1051634004/",
           "description": "",
           "badge": "",
           "source": "qidian",
-          "sourceId": "1048754564"
+          "sourceId": "1051634004"
         },
         {
           "rank": 16,
@@ -703,18 +703,6 @@
         },
         {
           "rank": 18,
-          "title": "同时穿越？可我没灵魂啊！",
-          "author": "偷偷摸鱼的魔芋",
-          "category": "诸天无限",
-          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051689304/180",
-          "bookURL": "https://m.qidian.com/book/1051689304/",
-          "description": "",
-          "badge": "",
-          "source": "qidian",
-          "sourceId": "1051689304"
-        },
-        {
-          "rank": 19,
           "title": "转生女主播：从底边串到顶流",
           "author": "哈基米南北绿都",
           "category": "轻小说",
@@ -726,7 +714,7 @@
           "sourceId": "1051753706"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "美利坚1985：不垄断怎么上桌",
           "author": "六便士纸币",
           "category": "都市",
@@ -736,6 +724,18 @@
           "badge": "",
           "source": "qidian",
           "sourceId": "1051694609"
+        },
+        {
+          "rank": 20,
+          "title": "人在聊斋，家兄吕洞宾",
+          "author": "不留其名",
+          "category": "仙侠",
+          "coverURL": "https://bookcover.yuewen.com/qdbimg/349573/1051727766/180",
+          "bookURL": "https://m.qidian.com/book/1051727766/",
+          "description": "",
+          "badge": "",
+          "source": "qidian",
+          "sourceId": "1051727766"
         }
       ]
     },
@@ -751,7 +751,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/1940777.png",
           "bookURL": "https://www.zongheng.com/detail/1435440",
           "description": "",
-          "badge": "5514",
+          "badge": "5591",
           "source": "zongheng",
           "sourceId": "1435440"
         },
@@ -763,7 +763,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/e452c9d.png",
           "bookURL": "https://www.zongheng.com/detail/1336976",
           "description": "",
-          "badge": "4475",
+          "badge": "4742",
           "source": "zongheng",
           "sourceId": "1336976"
         },
@@ -775,33 +775,33 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/65b1446.png",
           "bookURL": "https://www.zongheng.com/detail/1366535",
           "description": "",
-          "badge": "1420",
+          "badge": "1558",
           "source": "zongheng",
           "sourceId": "1366535"
         },
         {
           "rank": 4,
-          "title": "明君",
-          "author": "",
-          "category": "",
-          "coverURL": "",
-          "bookURL": "https://www.zongheng.com/detail/1610880",
-          "description": "",
-          "badge": "1302",
-          "source": "zongheng",
-          "sourceId": "1610880"
-        },
-        {
-          "rank": 5,
           "title": "剑来",
           "author": "",
           "category": "",
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/672340",
           "description": "",
-          "badge": "1281",
+          "badge": "1436",
           "source": "zongheng",
           "sourceId": "672340"
+        },
+        {
+          "rank": 5,
+          "title": "明君",
+          "author": "",
+          "category": "",
+          "coverURL": "",
+          "bookURL": "https://www.zongheng.com/detail/1610880",
+          "description": "",
+          "badge": "1325",
+          "source": "zongheng",
+          "sourceId": "1610880"
         },
         {
           "rank": 6,
@@ -811,7 +811,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1552353",
           "description": "",
-          "badge": "900",
+          "badge": "1089",
           "source": "zongheng",
           "sourceId": "1552353"
         },
@@ -823,7 +823,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/916691",
           "description": "",
-          "badge": "895",
+          "badge": "1087",
           "source": "zongheng",
           "sourceId": "916691"
         },
@@ -835,7 +835,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1385191",
           "description": "",
-          "badge": "814",
+          "badge": "874",
           "source": "zongheng",
           "sourceId": "1385191"
         },
@@ -847,7 +847,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1473924",
           "description": "",
-          "badge": "762",
+          "badge": "829",
           "source": "zongheng",
           "sourceId": "1473924"
         },
@@ -859,7 +859,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1412188",
           "description": "",
-          "badge": "713",
+          "badge": "751",
           "source": "zongheng",
           "sourceId": "1412188"
         },
@@ -883,7 +883,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1268659",
           "description": "",
-          "badge": "09 鸿蒙霸体诀",
+          "badge": "08 鸿蒙霸体诀",
           "source": "zongheng",
           "sourceId": "1268659"
         },
@@ -913,7 +913,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/1940777.png",
           "bookURL": "https://www.zongheng.com/detail/1656308",
           "description": "",
-          "badge": "28376",
+          "badge": "56079",
           "source": "zongheng",
           "sourceId": "1656308"
         },
@@ -925,7 +925,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/e452c9d.png",
           "bookURL": "https://www.zongheng.com/detail/1649918",
           "description": "",
-          "badge": "16323",
+          "badge": "24712",
           "source": "zongheng",
           "sourceId": "1649918"
         },
@@ -937,57 +937,57 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/65b1446.png",
           "bookURL": "https://www.zongheng.com/detail/1656311",
           "description": "",
-          "badge": "4811",
+          "badge": "7762",
           "source": "zongheng",
           "sourceId": "1656311"
         },
         {
           "rank": 4,
-          "title": "重生97：被村长儿子顶替后我暴富了",
-          "author": "",
-          "category": "",
-          "coverURL": "",
-          "bookURL": "https://www.zongheng.com/detail/1643389",
-          "description": "",
-          "badge": "1708",
-          "source": "zongheng",
-          "sourceId": "1643389"
-        },
-        {
-          "rank": 5,
           "title": "暴君崇祯，我为大明再续国祚",
           "author": "",
           "category": "",
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1649546",
           "description": "",
-          "badge": "1608",
+          "badge": "3613",
           "source": "zongheng",
           "sourceId": "1649546"
         },
         {
-          "rank": 6,
-          "title": "高高在上不给碰，改娶富商千金你哭啥？",
-          "author": "",
-          "category": "",
-          "coverURL": "",
-          "bookURL": "https://www.zongheng.com/detail/1654315",
-          "description": "",
-          "badge": "1591",
-          "source": "zongheng",
-          "sourceId": "1654315"
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "大乾武圣：从边关军户开始！",
           "author": "",
           "category": "",
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1651565",
           "description": "",
-          "badge": "1536",
+          "badge": "3114",
           "source": "zongheng",
           "sourceId": "1651565"
+        },
+        {
+          "rank": 6,
+          "title": "重生97：被村长儿子顶替后我暴富了",
+          "author": "",
+          "category": "",
+          "coverURL": "",
+          "bookURL": "https://www.zongheng.com/detail/1643389",
+          "description": "",
+          "badge": "3077",
+          "source": "zongheng",
+          "sourceId": "1643389"
+        },
+        {
+          "rank": 7,
+          "title": "高高在上不给碰，改娶富商千金你哭啥？",
+          "author": "",
+          "category": "",
+          "coverURL": "",
+          "bookURL": "https://www.zongheng.com/detail/1654315",
+          "description": "",
+          "badge": "2563",
+          "source": "zongheng",
+          "sourceId": "1654315"
         },
         {
           "rank": 8,
@@ -997,7 +997,7 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1643566",
           "description": "",
-          "badge": "1518",
+          "badge": "2340",
           "source": "zongheng",
           "sourceId": "1643566"
         },
@@ -1009,21 +1009,21 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1649241",
           "description": "",
-          "badge": "1451",
+          "badge": "2211",
           "source": "zongheng",
           "sourceId": "1649241"
         },
         {
           "rank": 10,
-          "title": "末世：我靠吸血觉醒",
+          "title": "修仙：从天书残页开始",
           "author": "",
           "category": "",
           "coverURL": "",
-          "bookURL": "https://www.zongheng.com/detail/1655731",
+          "bookURL": "https://www.zongheng.com/detail/1645341",
           "description": "",
-          "badge": "1352",
+          "badge": "2157",
           "source": "zongheng",
-          "sourceId": "1655731"
+          "sourceId": "1645341"
         },
         {
           "rank": 11,
@@ -1033,7 +1033,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/1940777.png",
           "bookURL": "https://www.zongheng.com/detail/1622055",
           "description": "",
-          "badge": "民国第一武圣 藏雷客 42.2 万字",
+          "badge": "民国第一武圣 藏雷客 42.9 万字",
           "source": "zongheng",
           "sourceId": "1622055"
         },
@@ -1057,7 +1057,7 @@
           "coverURL": "https://revo.zongheng.com/www/2024/images/65b1446.png",
           "bookURL": "https://www.zongheng.com/detail/1296262",
           "description": "",
-          "badge": "2122",
+          "badge": "1494",
           "source": "zongheng",
           "sourceId": "1296262"
         },
@@ -1069,43 +1069,55 @@
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/408586",
           "description": "",
-          "badge": "1696",
+          "badge": "936",
           "source": "zongheng",
           "sourceId": "408586"
         },
         {
           "rank": 15,
-          "title": "吞天神体",
+          "title": "剑动仙朝",
           "author": "",
           "category": "",
           "coverURL": "",
-          "bookURL": "https://www.zongheng.com/detail/1360196",
+          "bookURL": "https://www.zongheng.com/detail/1456066",
           "description": "",
-          "badge": "1326",
+          "badge": "927",
           "source": "zongheng",
-          "sourceId": "1360196"
+          "sourceId": "1456066"
         },
         {
           "rank": 16,
+          "title": "吞噬九重天",
+          "author": "",
+          "category": "",
+          "coverURL": "",
+          "bookURL": "https://www.zongheng.com/detail/1269302",
+          "description": "",
+          "badge": "903",
+          "source": "zongheng",
+          "sourceId": "1269302"
+        },
+        {
+          "rank": 17,
           "title": "人生读档：2001",
           "author": "",
           "category": "",
-          "coverURL": "https://revo.zongheng.com/www/2024/images/65b1446.png",
+          "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/1589055",
           "description": "",
-          "badge": "1094",
+          "badge": "2014",
           "source": "zongheng",
           "sourceId": "1589055"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "title": "星辰之主",
           "author": "",
           "category": "",
           "coverURL": "",
           "bookURL": "https://www.zongheng.com/detail/325639",
           "description": "",
-          "badge": "728",
+          "badge": "1204",
           "source": "zongheng",
           "sourceId": "325639"
         }
